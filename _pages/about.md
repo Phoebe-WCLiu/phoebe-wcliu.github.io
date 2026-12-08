@@ -17,5 +17,4 @@ MSc in Osteoarchaeology (2020-2021) University of Sheffield
 
 BSocSc (Hons) in Sociology, Minor in Psychology (2014-2018) Hong Kong Baptist University
 
-Getting started
 ======
