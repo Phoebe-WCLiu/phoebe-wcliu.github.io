@@ -48,7 +48,7 @@
 
 
 
-{% if post.excerpt %}
+{% if post.excerpt and post.collection != 'teaching' %}
   <details>
     <summary>Abstract</summary>
     <p>{{ post.excerpt | markdownify }}</p>  <!-- Use markdownify if your excerpt has Markdown formatting -->
