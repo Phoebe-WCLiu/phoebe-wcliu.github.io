@@ -11,10 +11,8 @@ My doctoral research, conducted in the Sheffield Zooarchaeology Lab at the Unive
 
 Education
 ======
-PhD in Zooarchaeology (2022-2025) University of Sheffield
+* PhD in Zooarchaeology (2022–2025), University of Sheffield
 
-MSc in Osteoarchaeology (2020-2021) University of Sheffield
+* MSc in Osteoarchaeology, Distinction (2020–2021), University of Sheffield
 
-BSocSc (Hons) in Sociology, Minor in Psychology (2014-2018) Hong Kong Baptist University
-
-======
+* BSocSc (Hons) in Sociology, Minor in Psychology (2014–2018), Hong Kong Baptist University
